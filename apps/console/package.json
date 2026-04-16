@@ -1,7 +1,7 @@
 {
     "private": true,
     "name": "@wso2is/console",
-    "version": "4.4.0",
+    "version": "4.4.1",
     "description": "WSO2 Identity Server Console",
     "author": "WSO2",
     "license": "Apache-2.0",
@@ -118,7 +118,7 @@
         "@wso2is/forms": "^2.3.25",
         "@wso2is/i18n": "^2.39.0",
         "@wso2is/react-components": "^2.10.0",
-        "@wso2is/theme": "^2.10.0",
+        "@wso2is/theme": "^2.10.1",
         "@wso2is/validation": "^2.4.2",
         "axios": "^1.7.0",
         "codemirror": "^5.52.0",
